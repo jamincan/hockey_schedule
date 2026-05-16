@@ -1,0 +1,8 @@
+[project]
+name = "hockey_schedule"
+version = "0.1.0"
+description = "Pulls hockey league schedules"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.34.2",
+]
